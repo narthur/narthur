@@ -17,7 +17,7 @@ the [Beeminder](https://www.beeminder.com) ecosystem.
 
 ### Writing
 
-I send **[Narthur Online](https://narthur.substack.com)** — a mostly-weekly note on
+I send **[Narthur Online](https://www.nathanarthur.com/writing)** — a mostly-weekly note on
 productivity tools, AI, and the random thoughts of a self-employed dev with ADHD.
 
 ### Work with me
