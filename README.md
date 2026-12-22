@@ -1,6 +1,6 @@
 # Hi, I'm Nathan 👋
 
-Self-employed full-stack web developer (and ADHD human) building tools that
+Self-employed full-stack web developer building tools that
 help people actually do what they mean to do. I run
 [Pine Peak Digital](https://pinepeakdigital.com) and spend a lot of time in
 the [Beeminder](https://www.beeminder.com) ecosystem.
@@ -18,7 +18,7 @@ the [Beeminder](https://www.beeminder.com) ecosystem.
 ### Writing
 
 I send **[Narthur Online](https://www.nathanarthur.com/writing)** — a mostly-weekly note on
-productivity tools, AI, and the random thoughts of a self-employed dev with ADHD.
+productivity tools, AI, and the random thoughts of a self-employed dev.
 
 ### Work with me
 
